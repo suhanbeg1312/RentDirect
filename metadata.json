@@ -1,0 +1,8 @@
+{
+  "name": "RentDirect",
+  "description": "Smart student housing discovery, true-cost comparison, 360° virtual tours, location intelligence, and move-in documentation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
